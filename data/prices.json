@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-28T07:48:00.885Z",
-  "updatedTbilisi": "28 ნოე. 2026, 11:48",
+  "updated": "2026-11-28T17:32:06.086Z",
+  "updatedTbilisi": "28 ნოე. 2026, 21:32",
   "currency": "GEL",
   "sources": [
     "priceshub.ge",
@@ -20,7 +20,7 @@
         {
           "company": "rompetrol",
           "label": "რომპეტროლი",
-          "price": 3.94,
+          "price": 3.81,
           "product": "ევრო რეგულარი",
           "octane": "92/93"
         },
@@ -57,7 +57,7 @@
         {
           "company": "rompetrol",
           "label": "რომპეტროლი",
-          "price": 4.25,
+          "price": 4.02,
           "product": "ეფიქს პრემიუმი",
           "octane": "95"
         },
@@ -87,7 +87,7 @@
         {
           "company": "rompetrol",
           "label": "რომპეტროლი",
-          "price": 4.55,
+          "price": 4.42,
           "product": "ეფიქს სუპერი",
           "octane": "98"
         },
@@ -124,7 +124,7 @@
         {
           "company": "rompetrol",
           "label": "რომპეტროლი",
-          "price": 4.84,
+          "price": 4.79,
           "product": "ევრო დიზელი",
           "octane": "51"
         },
@@ -209,7 +209,7 @@
     "super": {
       "company": "rompetrol",
       "label": "რომპეტროლი",
-      "price": 4.55
+      "price": 4.42
     },
     "diesel": {
       "company": "neogas",
@@ -281,31 +281,31 @@
         {
           "name": "ეფიქს სუპერი",
           "octane": "98",
-          "price": 4.55,
+          "price": 4.42,
           "category": "super"
         },
         {
           "name": "ეფიქს პრემიუმი",
           "octane": "95",
-          "price": 4.25,
+          "price": 4.02,
           "category": "premium"
         },
         {
           "name": "ევრო რეგულარი",
           "octane": "92/93",
-          "price": 3.94,
+          "price": 3.81,
           "category": "regular"
         },
         {
           "name": "ეფიქს ევრო დიზელი",
           "octane": "51",
-          "price": 4.89,
+          "price": 4.84,
           "category": "diesel"
         },
         {
           "name": "ევრო დიზელი",
           "octane": "51",
-          "price": 4.84,
+          "price": 4.79,
           "category": "diesel"
         }
       ]
