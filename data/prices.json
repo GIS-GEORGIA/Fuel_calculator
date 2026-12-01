@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30T08:30:20.414Z",
-  "updatedTbilisi": "30 ნოე. 2026, 12:30",
+  "updated": "2026-12-01T16:04:25.211Z",
+  "updatedTbilisi": "1 დეკ. 2026, 20:04",
   "currency": "GEL",
   "sources": [
     "priceshub.ge",
@@ -25,22 +25,22 @@
           "octane": "92/93"
         },
         {
+          "company": "socar",
+          "label": "სოკარი",
+          "price": 3.88,
+          "product": "ნანო ევრო რეგულარი",
+          "octane": "92/93",
+          "cross": {
+            "geogid": 3.88,
+            "diff": 0
+          }
+        },
+        {
           "company": "lukoil",
           "label": "ლუკოილი",
           "price": 3.97,
           "product": "ევრო რეგულარი",
           "octane": "92"
-        },
-        {
-          "company": "socar",
-          "label": "სოკარი",
-          "price": 4,
-          "product": "ნანო ევრო რეგულარი",
-          "octane": "92/93",
-          "cross": {
-            "geogid": 4,
-            "diff": 0
-          }
         }
       ]
     },
@@ -62,22 +62,22 @@
           "octane": "95"
         },
         {
+          "company": "socar",
+          "label": "სოკარი",
+          "price": 4.2,
+          "product": "ნანო პრემიუმი",
+          "octane": "95",
+          "cross": {
+            "geogid": 4.2,
+            "diff": 0
+          }
+        },
+        {
           "company": "lukoil",
           "label": "ლუკოილი",
           "price": 4.27,
           "product": "პრემიუმ ექტო",
           "octane": "95"
-        },
-        {
-          "company": "socar",
-          "label": "სოკარი",
-          "price": 4.31,
-          "product": "ნანო პრემიუმი",
-          "octane": "95",
-          "cross": {
-            "geogid": 4.31,
-            "diff": 0
-          }
         }
       ]
     },
@@ -92,22 +92,22 @@
           "octane": "98"
         },
         {
+          "company": "socar",
+          "label": "სოკარი",
+          "price": 4.5,
+          "product": "ნანო სუპერი",
+          "octane": "98",
+          "cross": {
+            "geogid": 4.5,
+            "diff": 0
+          }
+        },
+        {
           "company": "lukoil",
           "label": "ლუკოილი",
           "price": 4.58,
           "product": "სუპერ ექტო",
           "octane": "98"
-        },
-        {
-          "company": "socar",
-          "label": "სოკარი",
-          "price": 4.65,
-          "product": "ნანო სუპერი",
-          "octane": "98",
-          "cross": {
-            "geogid": 4.65,
-            "diff": 0
-          }
         }
       ]
     },
@@ -152,22 +152,22 @@
       "label": "თხევადი გაზი (LPG)",
       "ranking": [
         {
+          "company": "socar",
+          "label": "სოკარი",
+          "price": 1.75,
+          "product": "თხევადი გაზი (LPG)",
+          "octane": "",
+          "cross": {
+            "geogid": 1.75,
+            "diff": 0
+          }
+        },
+        {
           "company": "neogas",
           "label": "ნეოგაზი",
           "price": 1.85,
           "product": "თხევადი გაზი (LPG)",
           "octane": ""
-        },
-        {
-          "company": "socar",
-          "label": "სოკარი",
-          "price": 2.09,
-          "product": "თხევადი გაზი (LPG)",
-          "octane": "",
-          "cross": {
-            "geogid": 2.09,
-            "diff": 0
-          }
         }
       ]
     },
@@ -217,9 +217,9 @@
       "price": 4.5
     },
     "lpg": {
-      "company": "neogas",
-      "label": "ნეოგაზი",
-      "price": 1.85
+      "company": "socar",
+      "label": "სოკარი",
+      "price": 1.75
     },
     "cng": {
       "company": "socar",
@@ -234,19 +234,19 @@
         {
           "name": "ნანო სუპერი",
           "octane": "98",
-          "price": 4.65,
+          "price": 4.5,
           "category": "super"
         },
         {
           "name": "ნანო პრემიუმი",
           "octane": "95",
-          "price": 4.31,
+          "price": 4.2,
           "category": "premium"
         },
         {
           "name": "ნანო ევრო რეგულარი",
           "octane": "92/93",
-          "price": 4,
+          "price": 3.88,
           "category": "regular"
         },
         {
@@ -264,7 +264,7 @@
         {
           "name": "თხევადი გაზი (LPG)",
           "octane": "",
-          "price": 2.09,
+          "price": 1.75,
           "category": "lpg"
         },
         {
