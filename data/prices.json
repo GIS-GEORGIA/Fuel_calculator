@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05T02:54:16.018Z",
-  "updatedTbilisi": "5 დეკ. 2026, 06:54",
+  "updated": "2026-12-05T11:56:38.876Z",
+  "updatedTbilisi": "5 დეკ. 2026, 15:56",
   "currency": "GEL",
   "sources": [
     "priceshub.ge",
@@ -71,11 +71,11 @@
         {
           "company": "socar",
           "label": "სოკარი",
-          "price": 4.2,
+          "price": 4.17,
           "product": "ნანო პრემიუმი",
           "octane": "95",
           "cross": {
-            "geogid": 4.2,
+            "geogid": 4.17,
             "diff": 0
           }
         }
@@ -129,22 +129,22 @@
           "octane": "51"
         },
         {
+          "company": "socar",
+          "label": "სოკარი",
+          "price": 4.8,
+          "product": "ევრო 5 დიზელი",
+          "octane": "53",
+          "cross": {
+            "geogid": 4.8,
+            "diff": 0
+          }
+        },
+        {
           "company": "lukoil",
           "label": "ლუკოილი",
           "price": 4.8,
           "product": "ევრო დიზელი",
           "octane": "51"
-        },
-        {
-          "company": "socar",
-          "label": "სოკარი",
-          "price": 4.85,
-          "product": "ევრო 5 დიზელი",
-          "octane": "53",
-          "cross": {
-            "geogid": 4.85,
-            "diff": 0
-          }
         }
       ]
     },
@@ -240,7 +240,7 @@
         {
           "name": "ნანო პრემიუმი",
           "octane": "95",
-          "price": 4.2,
+          "price": 4.17,
           "category": "premium"
         },
         {
@@ -252,13 +252,13 @@
         {
           "name": "ნანო ევრო 5 დიზელი",
           "octane": "53",
-          "price": 4.9,
+          "price": 4.85,
           "category": "diesel"
         },
         {
           "name": "ევრო 5 დიზელი",
           "octane": "53",
-          "price": 4.85,
+          "price": 4.8,
           "category": "diesel"
         },
         {
