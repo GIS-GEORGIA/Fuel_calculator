@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13T05:57:23.459Z",
-  "updatedTbilisi": "13 დეკ. 2026, 09:57",
+  "updated": "2026-12-13T21:34:52.356Z",
+  "updatedTbilisi": "14 დეკ. 2026, 01:34",
   "currency": "GEL",
   "sources": [
     "priceshub.ge",
@@ -158,8 +158,8 @@
           "product": "თხევადი გაზი (LPG)",
           "octane": "",
           "cross": {
-            "geogid": 2.09,
-            "diff": -0.34
+            "geogid": 1.75,
+            "diff": 0
           }
         },
         {
@@ -375,14 +375,5 @@
       ]
     }
   },
-  "discrepancies": [
-    {
-      "company": "socar",
-      "label": "სოკარი",
-      "category": "lpg",
-      "priceshub": 1.75,
-      "geogid": 2.09,
-      "diff": -0.34
-    }
-  ]
+  "discrepancies": []
 }
