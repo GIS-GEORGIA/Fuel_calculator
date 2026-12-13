@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12T14:47:15.398Z",
-  "updatedTbilisi": "12 დეკ. 2026, 18:47",
+  "updated": "2026-12-13T05:57:23.459Z",
+  "updatedTbilisi": "13 დეკ. 2026, 09:57",
   "currency": "GEL",
   "sources": [
     "priceshub.ge",
@@ -152,22 +152,22 @@
       "label": "თხევადი გაზი (LPG)",
       "ranking": [
         {
+          "company": "socar",
+          "label": "სოკარი",
+          "price": 1.75,
+          "product": "თხევადი გაზი (LPG)",
+          "octane": "",
+          "cross": {
+            "geogid": 2.09,
+            "diff": -0.34
+          }
+        },
+        {
           "company": "neogas",
           "label": "ნეოგაზი",
           "price": 1.95,
           "product": "თხევადი გაზი (LPG)",
           "octane": ""
-        },
-        {
-          "company": "socar",
-          "label": "სოკარი",
-          "price": 2.09,
-          "product": "თხევადი გაზი (LPG)",
-          "octane": "",
-          "cross": {
-            "geogid": 2.09,
-            "diff": 0
-          }
         }
       ]
     },
@@ -217,9 +217,9 @@
       "price": 4.45
     },
     "lpg": {
-      "company": "neogas",
-      "label": "ნეოგაზი",
-      "price": 1.95
+      "company": "socar",
+      "label": "სოკარი",
+      "price": 1.75
     },
     "cng": {
       "company": "socar",
@@ -264,7 +264,7 @@
         {
           "name": "თხევადი გაზი (LPG)",
           "octane": "",
-          "price": 2.09,
+          "price": 1.75,
           "category": "lpg"
         },
         {
@@ -375,5 +375,14 @@
       ]
     }
   },
-  "discrepancies": []
+  "discrepancies": [
+    {
+      "company": "socar",
+      "label": "სოკარი",
+      "category": "lpg",
+      "priceshub": 1.75,
+      "geogid": 2.09,
+      "diff": -0.34
+    }
+  ]
 }
