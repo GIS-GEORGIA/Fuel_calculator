@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13T21:34:52.356Z",
-  "updatedTbilisi": "14 დეკ. 2026, 01:34",
+  "updated": "2026-12-15T11:59:56.511Z",
+  "updatedTbilisi": "15 დეკ. 2026, 15:59",
   "currency": "GEL",
   "sources": [
     "priceshub.ge",
@@ -13,7 +13,7 @@
         {
           "company": "neogas",
           "label": "ნეოგაზი",
-          "price": 3.6,
+          "price": 3.5,
           "product": "რეგულარი",
           "octane": "92"
         },
@@ -117,7 +117,7 @@
         {
           "company": "neogas",
           "label": "ნეოგაზი",
-          "price": 4.45,
+          "price": 4.35,
           "product": "ევრო დიზელი",
           "octane": "51"
         },
@@ -152,22 +152,22 @@
       "label": "თხევადი გაზი (LPG)",
       "ranking": [
         {
-          "company": "socar",
-          "label": "სოკარი",
-          "price": 1.75,
-          "product": "თხევადი გაზი (LPG)",
-          "octane": "",
-          "cross": {
-            "geogid": 1.75,
-            "diff": 0
-          }
-        },
-        {
           "company": "neogas",
           "label": "ნეოგაზი",
           "price": 1.95,
           "product": "თხევადი გაზი (LPG)",
           "octane": ""
+        },
+        {
+          "company": "socar",
+          "label": "სოკარი",
+          "price": 2.09,
+          "product": "თხევადი გაზი (LPG)",
+          "octane": "",
+          "cross": {
+            "geogid": 2.09,
+            "diff": 0
+          }
         }
       ]
     },
@@ -199,7 +199,7 @@
     "regular": {
       "company": "neogas",
       "label": "ნეოგაზი",
-      "price": 3.6
+      "price": 3.5
     },
     "premium": {
       "company": "neogas",
@@ -214,12 +214,12 @@
     "diesel": {
       "company": "neogas",
       "label": "ნეოგაზი",
-      "price": 4.45
+      "price": 4.35
     },
     "lpg": {
-      "company": "socar",
-      "label": "სოკარი",
-      "price": 1.75
+      "company": "neogas",
+      "label": "ნეოგაზი",
+      "price": 1.95
     },
     "cng": {
       "company": "socar",
@@ -264,7 +264,7 @@
         {
           "name": "თხევადი გაზი (LPG)",
           "octane": "",
-          "price": 1.75,
+          "price": 2.09,
           "category": "lpg"
         },
         {
@@ -351,13 +351,13 @@
         {
           "name": "რეგულარი",
           "octane": "92",
-          "price": 3.6,
+          "price": 3.5,
           "category": "regular"
         },
         {
           "name": "ევრო დიზელი",
           "octane": "51",
-          "price": 4.45,
+          "price": 4.35,
           "category": "diesel"
         },
         {
