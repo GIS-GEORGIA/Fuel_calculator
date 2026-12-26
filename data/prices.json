@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T09:57:58.347Z",
-  "updatedTbilisi": "26 დეკ. 2026, 13:57",
+  "updated": "2026-12-26T17:40:09.266Z",
+  "updatedTbilisi": "26 დეკ. 2026, 21:40",
   "currency": "GEL",
   "sources": [
     "priceshub.ge",
@@ -68,8 +68,8 @@
           "product": "ნანო პრემიუმი",
           "octane": "95",
           "cross": {
-            "geogid": 4.12,
-            "diff": -0.05
+            "geogid": 4.07,
+            "diff": 0
           }
         },
         {
@@ -135,8 +135,8 @@
           "product": "ევრო 5 დიზელი",
           "octane": "53",
           "cross": {
-            "geogid": 4.75,
-            "diff": -0.1
+            "geogid": 4.65,
+            "diff": 0
           }
         },
         {
@@ -375,14 +375,5 @@
       ]
     }
   },
-  "discrepancies": [
-    {
-      "company": "socar",
-      "label": "სოკარი",
-      "category": "diesel",
-      "priceshub": 4.65,
-      "geogid": 4.75,
-      "diff": -0.1
-    }
-  ]
+  "discrepancies": []
 }
