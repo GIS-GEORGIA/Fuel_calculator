@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T06:25:19.734Z",
-  "updatedTbilisi": "30 დეკ. 2026, 10:25",
+  "updated": "2026-12-30T16:59:41.216Z",
+  "updatedTbilisi": "30 დეკ. 2026, 20:59",
   "currency": "GEL",
   "sources": [
     "priceshub.ge",
@@ -13,7 +13,7 @@
         {
           "company": "neogas",
           "label": "ნეოგაზი",
-          "price": 3.4,
+          "price": 3.35,
           "product": "რეგულარი",
           "octane": "92"
         },
@@ -117,7 +117,7 @@
         {
           "company": "neogas",
           "label": "ნეოგაზი",
-          "price": 4.3,
+          "price": 4.2,
           "product": "ევრო დიზელი",
           "octane": "51"
         },
@@ -199,7 +199,7 @@
     "regular": {
       "company": "neogas",
       "label": "ნეოგაზი",
-      "price": 3.4
+      "price": 3.35
     },
     "premium": {
       "company": "neogas",
@@ -214,7 +214,7 @@
     "diesel": {
       "company": "neogas",
       "label": "ნეოგაზი",
-      "price": 4.3
+      "price": 4.2
     },
     "lpg": {
       "company": "socar",
@@ -351,13 +351,13 @@
         {
           "name": "რეგულარი",
           "octane": "92",
-          "price": 3.4,
+          "price": 3.35,
           "category": "regular"
         },
         {
           "name": "ევრო დიზელი",
           "octane": "51",
-          "price": 4.3,
+          "price": 4.2,
           "category": "diesel"
         },
         {
