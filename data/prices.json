@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T06:53:51.253Z",
-  "updatedTbilisi": "1 იან. 2027, 10:53",
+  "updated": "2027-01-01T17:24:02.980Z",
+  "updatedTbilisi": "1 იან. 2027, 21:24",
   "currency": "GEL",
   "sources": [
     "priceshub.ge",
@@ -170,18 +170,18 @@
         {
           "company": "socar",
           "label": "სოკარი",
-          "price": 1.6,
+          "price": 2.1,
           "product": "ბუნებრივი აირი (CNG)",
           "octane": "",
           "cross": {
-            "geogid": 1.6,
+            "geogid": 2.1,
             "diff": 0
           }
         },
         {
           "company": "neogas",
           "label": "ნეოგაზი",
-          "price": 1.6,
+          "price": 2.1,
           "product": "ბუნებრივი აირი (CNG)",
           "octane": ""
         }
@@ -217,7 +217,7 @@
     "cng": {
       "company": "socar",
       "label": "სოკარი",
-      "price": 1.6
+      "price": 2.1
     }
   },
   "companies": {
@@ -263,7 +263,7 @@
         {
           "name": "ბუნებრივი აირი (CNG)",
           "octane": "",
-          "price": 1.6,
+          "price": 2.1,
           "category": "cng"
         }
       ]
@@ -356,7 +356,7 @@
         {
           "name": "ბუნებრივი აირი (CNG)",
           "octane": "",
-          "price": 1.6,
+          "price": 2.1,
           "category": "cng"
         }
       ]
