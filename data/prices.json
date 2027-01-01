@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T23:36:36.434Z",
-  "updatedTbilisi": "1 იან. 2027, 03:36",
+  "updated": "2027-01-01T06:53:51.253Z",
+  "updatedTbilisi": "1 იან. 2027, 10:53",
   "currency": "GEL",
   "sources": [
     "priceshub.ge",
@@ -15,6 +15,13 @@
           "label": "ნეოგაზი",
           "price": 3.35,
           "product": "რეგულარი",
+          "octane": "92"
+        },
+        {
+          "company": "lukoil",
+          "label": "ლუკოილი",
+          "price": 3.77,
+          "product": "ევრო რეგულარი",
           "octane": "92"
         },
         {
@@ -55,6 +62,13 @@
           "octane": "95"
         },
         {
+          "company": "lukoil",
+          "label": "ლუკოილი",
+          "price": 4.02,
+          "product": "პრემიუმ ექტო",
+          "octane": "95"
+        },
+        {
           "company": "socar",
           "label": "სოკარი",
           "price": 4.07,
@@ -75,6 +89,13 @@
           "label": "რომპეტროლი",
           "price": 4.42,
           "product": "ეფიქს სუპერი",
+          "octane": "98"
+        },
+        {
+          "company": "lukoil",
+          "label": "ლუკოილი",
+          "price": 4.48,
+          "product": "სუპერ ექტო",
           "octane": "98"
         },
         {
@@ -117,6 +138,13 @@
             "geogid": 4.65,
             "diff": 0
           }
+        },
+        {
+          "company": "lukoil",
+          "label": "ლუკოილი",
+          "price": 4.68,
+          "product": "ევრო დიზელი",
+          "octane": "51"
         }
       ]
     },
@@ -271,6 +299,35 @@
           "name": "ევრო დიზელი",
           "octane": "51",
           "price": 4.58,
+          "category": "diesel"
+        }
+      ]
+    },
+    "lukoil": {
+      "label": "ლუკოილი",
+      "products": [
+        {
+          "name": "სუპერ ექტო",
+          "octane": "98",
+          "price": 4.48,
+          "category": "super"
+        },
+        {
+          "name": "პრემიუმ ექტო",
+          "octane": "95",
+          "price": 4.02,
+          "category": "premium"
+        },
+        {
+          "name": "ევრო რეგულარი",
+          "octane": "92",
+          "price": 3.77,
+          "category": "regular"
+        },
+        {
+          "name": "ევრო დიზელი",
+          "octane": "51",
+          "price": 4.68,
           "category": "diesel"
         }
       ]
